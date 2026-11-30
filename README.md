@@ -41,11 +41,12 @@
 | Lecture | Topic | Video |
 | --- | --- | --- |
 | M2-L1 | Regular expressions | [Watch on YouTube](https://youtu.be/3ix0iHBaZYg) |
-| M2-L2 | Finite automata and regular expressions| [Watch on YouTube](https://youtu.be/BdpUkXLk5NM) |
-| M2-L3 | Finite automata and regular expressions continue| [Watch on YouTube](https://youtu.be/2bDKXejs_dk). |
-| M2-L4 |Problems on regular expressions and automata conversions.| [Watch on YouTube](). |
-| M2-L5 |Proving languages not to be regular: the pumping lemma| [Watch on YouTube]() |
-| M2-L6 |Pumping lemma proof practice| [Watch on YouTube](). |
+| M2-L2A | Finite automata and regular expressions| [Watch on YouTube](https://youtu.be/BdpUkXLk5NM) |
+| M2-L2B | Finite automata and regular expressions continue| [Watch on YouTube](https://youtu.be/2bDKXejs_dk). |
+| M2-L3 |converting a regular expression to an Epsilon-NFA| [Watch on YouTube](https://youtu.be/AN4_HJLaI5g). |
+| M2-L4 |Problems on regular expressions and automata conversions.| [Watch on YouTube](https://youtu.be/y9UmnfYgAUI). |
+| M2-L5 |Proving languages not to be regular: the pumping lemma| [Watch on YouTube](https://youtu.be/qP0ygSio8v8) |
+| M2-L6 |Pumping lemma proof practice| [Watch on YouTube](https://youtu.be/3K0R9vGf8rI). |
 | M2-L7 |Closure properties of regular languages  | [Watch on YouTube](). |
 | M2-L8 |Equivalence and minimization of automata| [Watch on YouTube]() |
 | M2-L9 | Equivalence and minimization problems | [Watch on YouTube]() |
