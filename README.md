@@ -47,7 +47,7 @@
 | M2-L4 |Problems on regular expressions and automata conversions.| [Watch on YouTube](https://youtu.be/y9UmnfYgAUI). |
 | M2-L5 |Proving languages not to be regular: the pumping lemma| [Watch on YouTube](https://youtu.be/qP0ygSio8v8) |
 | M2-L6 |Pumping lemma proof practice| [Watch on YouTube](https://youtu.be/3K0R9vGf8rI). |
-| M2-L7 |Closure properties of regular languages  | [Watch on YouTube](). |
+| M2-L7 |Closure properties of regular languages  | [Watch on YouTube](https://youtu.be/A51PcujsO6k). |
 | M2-L8 |Equivalence and minimization of automata| [Watch on YouTube]() |
 | M2-L9 | Equivalence and minimization problems | [Watch on YouTube]() |
 | M2-L10 |Module 2 revision | [Watch on YouTube](https://youtu.be/rBLQMwXYHPU). |
