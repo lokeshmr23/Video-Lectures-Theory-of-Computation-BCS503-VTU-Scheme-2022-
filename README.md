@@ -79,8 +79,8 @@
 | M4-L5 | Chomsky normal form conversion problems| [Watch on YouTube](https://youtu.be/5KWZRTNh_N0) |
 | M4-L6 | The pumping lemma for context-free languages | [Watch on YouTube](https://youtu.be/PDAY32RaYi8). |
 | M4-L7 | Applying the CFL pumping lemma | [Watch on YouTube](https://youtu.be/jqvIXoX84GY). |
-| M4-L8 | Closure properties of context-free languages| [Watch on YouTube]() |
-| M4-L9 | Using closure properties to analyze languages | [Watch on YouTube]() |
+| M4-L8 | Closure properties of context-free languages| [Watch on YouTube](https://youtu.be/NWYBUwiqkhQ) |
+| M4-L9 | Using closure properties to analyze languages | [Watch on YouTube](https://youtu.be/j6iUoQc3XYs) |
 | M4-L10 |Module 4 revision; short quiz | [Watch on YouTube](). |
 
 
