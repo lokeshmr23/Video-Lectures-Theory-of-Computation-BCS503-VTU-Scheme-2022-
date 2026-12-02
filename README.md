@@ -10,7 +10,7 @@
 | M2| Regular Expressions and Properties of Regular Languages | [Doi Number](https://doi.org/10.5281/zenodo.24336102) |
 | M3| Context-Free Grammars and Pushdown Automata | [Doi Number](https://doi.org/10.5281/zenodo.24336261) |
 | M4| Normal Forms and Properties of Context-Free Languages  | [Doi Number](https://doi.org/10.5281/zenodo.24411758) |
-| M5| Turing Machines and Undecidability | [Doi Number]() |
+| M5| Turing Machines and Undecidability | [Doi Number](https://doi.org/10.5281/zenodo.24734678) |
 
 ### Module-Wise Classroom Presentation slide (50 hours | CO1 )
 | Classroom Presentation | All Module | Slides |
