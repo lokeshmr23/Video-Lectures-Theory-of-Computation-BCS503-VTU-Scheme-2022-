@@ -81,7 +81,7 @@
 | M4-L7 | Applying the CFL pumping lemma | [Watch on YouTube](https://youtu.be/jqvIXoX84GY). |
 | M4-L8 | Closure properties of context-free languages| [Watch on YouTube](https://youtu.be/NWYBUwiqkhQ) |
 | M4-L9 | Using closure properties to analyze languages | [Watch on YouTube](https://youtu.be/j6iUoQc3XYs) |
-| M4-L10 |Module 4 revision; short quiz | [Watch on YouTube](). |
+| M4-L10 |Module 4 revision; short quiz | [Watch on YouTube](https://youtu.be/5v0xqrnxkaI). |
 
 
 > More modules and lectures will be added as they are published. ⭐ Star this repo to stay updated!
