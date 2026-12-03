@@ -83,6 +83,20 @@
 | M4-L9 | Using closure properties to analyze languages | [Watch on YouTube](https://youtu.be/j6iUoQc3XYs) |
 | M4-L10 |Module 4 revision; short quiz | [Watch on YouTube](https://youtu.be/5v0xqrnxkaI). |
 
+### Module 5: Turing Machines and Undecidability    (10 hours | CO1)
+
+| Lecture | Topic | Video |
+| --- | --- | --- |
+| M5-L1| Introduction to Turing machines | [Watch on YouTube]() |
+| M5-L2 | The Turing machine | [Watch on YouTube]() |
+| M5-L3 | The language of a Turing machine| [Watch on YouTube](). |
+| M5-L4 | Turing machine design problems  | [Watch on YouTube](). |
+| M5-L5 | Programming techniques for Turing machines| [Watch on YouTube]() |
+| M5-L6 | Turing machine construction problems | [Watch on YouTube](). |
+| M5-L7 | Extensions to the basic Turing machine | [Watch on YouTube](). |
+| M5-L8 | Undecidability | [Watch on YouTube]() |
+| M5-L9 | Problems on recursive and recursively enumerable languages and undecidability | [Watch on YouTube]() |
+| M5-L10 | Module 5 revision and course-wide CO quiz | [Watch on YouTube](). |
 
 > More modules and lectures will be added as they are published. ⭐ Star this repo to stay updated!
                                                        🎓 Theory of Computation (BCS503) – Video Lectures
