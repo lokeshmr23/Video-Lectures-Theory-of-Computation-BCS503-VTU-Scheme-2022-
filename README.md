@@ -87,7 +87,7 @@
 
 | Lecture | Topic | Video |
 | --- | --- | --- |
-| M5-L1| Introduction to Turing machines | [Watch on YouTube]() |
+| M5-L1| Introduction to Turing machines | [Watch on YouTube](https://youtu.be/mbOBZ-N44eM) |
 | M5-L2 | The Turing machine | [Watch on YouTube]() |
 | M5-L3 | The language of a Turing machine| [Watch on YouTube](). |
 | M5-L4 | Turing machine design problems  | [Watch on YouTube](). |
