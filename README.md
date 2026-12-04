@@ -91,7 +91,7 @@
 | M5-L2 | The Turing machine | [Watch on YouTube](https://youtu.be/QPIGYeEvSuE) |
 | M5-L3 | The language of a Turing machine| [Watch on YouTube](https://youtu.be/UeeNVFi0Oj8). |
 | M5-L4 | Turing machine design problems  | [Watch on YouTube](https://youtu.be/G5ZdlsDepng). |
-| M5-L5 | Programming techniques for Turing machines| [Watch on YouTube]() |
+| M5-L5 | Programming techniques for Turing machines| [Watch on YouTube](https://youtu.be/BCfRha_nYkA) |
 | M5-L6 | Turing machine construction problems | [Watch on YouTube](). |
 | M5-L7 | Extensions to the basic Turing machine | [Watch on YouTube](). |
 | M5-L8 | Undecidability | [Watch on YouTube]() |
