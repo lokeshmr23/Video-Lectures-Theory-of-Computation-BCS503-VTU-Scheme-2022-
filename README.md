@@ -93,7 +93,7 @@
 | M5-L4 | Turing machine design problems  | [Watch on YouTube](https://youtu.be/G5ZdlsDepng). |
 | M5-L5 | Programming techniques for Turing machines| [Watch on YouTube](https://youtu.be/BCfRha_nYkA) |
 | M5-L6 | Turing machine construction problems | [Watch on YouTube](https://youtu.be/igXNIaMDryA). |
-| M5-L7 | Extensions to the basic Turing machine | [Watch on YouTube](). |
+| M5-L7 | Extensions to the basic Turing machine | [Watch on YouTube](https://youtu.be/l6C8RcGX8xA). |
 | M5-L8 | Undecidability | [Watch on YouTube]() |
 | M5-L9 | Problems on recursive and recursively enumerable languages and undecidability | [Watch on YouTube]() |
 | M5-L10 | Module 5 revision and course-wide CO quiz | [Watch on YouTube](). |
