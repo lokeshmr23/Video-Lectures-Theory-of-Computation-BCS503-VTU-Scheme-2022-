@@ -1,220 +1,240 @@
-### 4 Years Previous Year solved question Bank (3 hours | CO1|CO2|CO3|CO4|CO5)
-| question Bank | Previous 4 Year | Notes |
-| --- | --- | --- |
-| THEORY OF COMPUTATION Semester V | Course Code: BCS503| [Doi Number](https://doi.org/10.5281/zenodo.24335532) |
-
-### Module-Wise Notes (50 hours | CO1 )
-| Lecture Notes | All Module | Notes |
-| --- | --- | --- |
-| M1| Introduction to Finite Automata | [Doi Number](https://doi.org/10.5281/zenodo.24335981) |
-| M2| Regular Expressions and Properties of Regular Languages | [Doi Number](https://doi.org/10.5281/zenodo.24336102) |
-| M3| Context-Free Grammars and Pushdown Automata | [Doi Number](https://doi.org/10.5281/zenodo.24336261) |
-| M4| Normal Forms and Properties of Context-Free Languages  | [Doi Number](https://doi.org/10.5281/zenodo.24411758) |
-| M5| Turing Machines and Undecidability | [Doi Number](https://doi.org/10.5281/zenodo.24734678) |
-
-### Module-Wise Classroom Presentation slide (50 hours | CO1 )
-| Classroom Presentation | All Module | Slides |
-| --- | --- | --- |
-| M1| Introduction to Finite Automata | [Drive Link](https://drive.google.com/file/d/10oSZxrA0vds3qoR__RJ9QC67E-XSw629/view?usp=drive_link) |
-| M2| Regular Expressions and Properties of Regular Languages | [Drive Link](https://drive.google.com/file/d/1Z9o-REgWQZvo6wcgnWccDTkmaPiyL3Ll/view?usp=drive_link) |
-| M3| Context-Free Grammars and Pushdown Automata | [Drive Link](https://drive.google.com/file/d/1-1JbaTeCjbaSuiiqLuWUI76bRRrSGPVW/view?usp=drive_link) |
-| M4| Normal Forms and Properties of Context-Free Languages  | [Drive Link](https://drive.google.com/file/d/1k5p7YqWj24IWRWbBxM24Fpr06YLBf_8C/view?usp=drive_link) |
-| M5| Turing Machines and Undecidability | [Drive Link](https://drive.google.com/file/d/1LHi4gJPiGKaHmVZBuXJ-mIfteWMe5AoP/view?usp=drive_link) |
-
-### Module 1: Introduction to Finite Automata (10 hours | CO1|CO2|CO3|CO4|CO5)
-
-| Lecture | Topic | Video |
-| --- | --- | --- |
-| M1-L1 | Introduction to Finite Automata | [Watch on YouTube](https://youtu.be/YNv9m_pyhqA) |
-| M1-L2 | Central Concepts of Automata Theory| [Watch on YouTube](https://youtu.be/Ss_oIHip6Ec) |
-| M1-L3 |Deterministic Finite Automata (DFA)| [Watch on YouTube](https://youtu.be/cL76pfActFI). |
-| M1-L4 |DFA Design Problems and JFLAP Demonstration | [Watch on YouTube](https://youtu.be/gTOk2SNB3BU). |
-| M1-L5 |Nondeterministic Finite Automata (NFA)| [Watch on YouTube](https://youtu.be/zaZ4Z7N0BYg) |
-| M1-L6 |Tutorial: Group Problem Solving on NFA Design and Subset Construction| [Watch on YouTube](https://youtu.be/-M-IT73kHUI). |
-| M1-L7 |Text Search with Finite Automata | [Watch on YouTube](https://youtu.be/wskcAK-7E1M). |
-| M1-L8 | Finite Automata with Epsilon-Transitions| [Watch on YouTube](https://youtu.be/xwapChr-yF0) |
-| M1-L9 | JFLAP Simulation and Epsilon-NFA Conversion Problems | [Watch on YouTube](https://youtu.be/0JUQEnZelD4) |
-| M1-L10 |DFA Design Problems and JFLAP Demonstration BCS503 Module 1 VTU 5th Sem | [Watch on YouTube](https://youtu.be/2RlDfu35wgg). |
-
-### Module 2: Regular Expressions and Properties of Regular Languages  (10 hours | CO1)
-
-| Lecture | Topic | Video |
-| --- | --- | --- |
-| M2-L1 | Regular expressions | [Watch on YouTube](https://youtu.be/3ix0iHBaZYg) |
-| M2-L2A | Finite automata and regular expressions| [Watch on YouTube](https://youtu.be/BdpUkXLk5NM) |
-| M2-L2B | Finite automata and regular expressions continue| [Watch on YouTube](https://youtu.be/2bDKXejs_dk). |
-| M2-L3 |converting a regular expression to an Epsilon-NFA| [Watch on YouTube](https://youtu.be/AN4_HJLaI5g). |
-| M2-L4 |Problems on regular expressions and automata conversions.| [Watch on YouTube](https://youtu.be/y9UmnfYgAUI). |
-| M2-L5 |Proving languages not to be regular: the pumping lemma| [Watch on YouTube](https://youtu.be/qP0ygSio8v8) |
-| M2-L6 |Pumping lemma proof practice| [Watch on YouTube](https://youtu.be/3K0R9vGf8rI). |
-| M2-L7 |Closure properties of regular languages  | [Watch on YouTube](https://youtu.be/A51PcujsO6k). |
-| M2-L8 |Equivalence and minimization of automata| [Watch on YouTube](https://youtu.be/OcGQ7BSJbb0) |
-| M2-L9 | Equivalence and minimization problems | [Watch on YouTube](https://youtu.be/d33m7aNKFco) |
-| M2-L10 |Module 2 revision | [Watch on YouTube](https://youtu.be/rBLQMwXYHPU). |
-
-### Module 3: Context-Free Grammars and Pushdown Automata   (10 hours | CO1)
+# BCS503 · Theory of Computation — static website
+
+A single, self-contained course page for **VTU BCS503 Theory of Computation**
+(Semester V, Scheme 2022, Credits 04). Video-lecture-first: five modules, 52
+video sessions with JFLAP demonstrations, module-wise notes on Zenodo,
+classroom presentations on Google Drive, and a solved question bank covering the
+previous four years.
+
+Same design system as the BCS701 / BEC755D sites — same tokens, same
+components, same interactions. No build step, no framework, no dependencies
+beyond Google Fonts.
+
+---
+
+## Files
+
+| File | What it is |
+| --- | --- |
+| `index.html` | The entire site — HTML, CSS and JS in one file (~126 KB) |
+| `dr_lokesh_professor_new.png` | Profile photo used in the teacher section |
+| `render.yaml` | Render Blueprint for a static deploy |
+| `robots.txt` | Allows all crawlers |
+| `.gitignore` | Local notes / OS files |
+
+---
+
+## Course facts shown on the page
+
+| Item | Value |
+| --- | --- |
+| Course | Theory of Computation |
+| Code | BCS503 |
+| Semester | V · Scheme 2022 |
+| Credits | 04 |
+| L:T:P:S | 3:2:0:0 |
+| Pedagogy hours | 50 (30 lecture + 20 tutorial) |
+| CIE | 50 marks (25 tests + 25 assignment) |
+| SEE | 50 marks · 3 hours |
+| Total | 100 marks |
+| Textbook | Hopcroft, Motwani and Ullman, *Introduction to Automata Theory, Languages, and Computation*, 2nd Edition |
+| Tool | JFLAP — free, open-source, for simulating DFA/NFA/PDA/TM |
+
+---
+
+## Sections
+
+1. **Hero** — headline, four facts, featured player for M1-L1.
+2. **Why this series** — three value cards.
+3. **Lecture series** — course facts (BCS503, Sem V, 04 credits), featured
+   player, topic search, progress bar, five accordions.
+4. **Question bank** — five module banks + the full 4-year course bank.
+5. **Module-wise notes** — five rows, one Zenodo DOI each.
+6. **Classroom presentations** — five rows, one Drive deck each.
+7. **Course outcomes** — CO1–CO5 with Bloom levels, plus the JFLAP card.
+8. **Study time planner** — days left × hours per day → a day-by-day plan.
+9. **Exam guide** — 4-step routine, tips, final-week revision table.
+10. **Your teacher**, **Resources**, **FAQ**, **final CTA**.
+
+---
+
+## Lecture count — why 52, not 50
+
+The syllabus is **50 pedagogy hours** (30 lecture + 20 tutorial). The playlist is
+**52 videos**, because Modules 2 and 3 each carry 11 sessions (a topic was split
+into an `A`/`B` pair). Both numbers appear on the page and never contradict:
+"syllabus 50 hours" is a course fact, "52 video sessions" is what you can watch.
+
+Per module: M1 = 10, M2 = 11, M3 = 11, M4 = 10, M5 = 10.
+
+---
+
+## Two corrections made to the source data
+
+**1. Lecture codes in Modules 3, 4 and 5.**
+The supplied tables label some Module 3 rows `M2-L9` and `M2-L10`. Those are
+copy-paste slips — a Module 3 lecture cannot carry a Module 2 code, and it
+would have produced duplicate codes and broken the progress counter. Every code
+now matches its own module (`M3-L9`, `M3-L10`). **Topics and video links are
+untouched.**
+
+**2. Module COs.**
+The five module headings say `CO1` for all five modules, but the "Modules
+Overview" table in the same brief gives:
 
-| Lecture | Topic | Video |
-| --- | --- | --- |
-| M3-L1-A | Context-free grammars | [Watch on YouTube](https://youtu.be/A-PHDtaJ4Ws) |
-| M3-L1-B | Context-free grammars| [Watch on YouTube](https://youtu.be/HBr8yyZChYI) |
-| M3-L2 | Parse trees| [Watch on YouTube](https://youtu.be/InS-_4jG82U) |
-| M3-L3 | CFG design and parse tree problems| [Watch on YouTube](https://youtu.be/_EFcksYt5VU). |
-| M3-L4 | Ambiguity in grammars and languages | [Watch on YouTube](https://youtu.be/NBmNq7RahHY). |
-| M3-L5 | Definition of the pushdown automaton| [Watch on YouTube](https://youtu.be/P3o3tB5tS0Q) |
-| M3-L6 | PDA design problems| [Watch on YouTube](https://youtu.be/kQpJcrG--8A). |
-| M3-L7 | The languages of a PDA | [Watch on YouTube](https://youtu.be/y2SbrWMJuGA). |
-| M3-L8 | Deterministic pushdown automata| [Watch on YouTube](https://youtu.be/hSP96N58Pao) |
-| M2-L9 | CFG and PDA conversion problems | [Watch on YouTube](https://youtu.be/gMs9lmXNXE4) |
-| M2-L10 |Module 3 revision; short quiz | [Watch on YouTube](https://youtu.be/hvgU9Xd2a8E). |
+| Module | COs |
+| --- | --- |
+| M1 | CO1 |
+| M2 | CO1, CO2 |
+| M3 | CO3 |
+| M4 | CO3 |
+| M5 | CO4, CO5 |
+
+The overview table is used, because it is the only version where five modules
+map onto five COs.
+
+**Also:** `M1-L10` and `M2-L10` share the exact topic wording of other lectures
+("DFA Design Problems and JFLAP Demonstration", "Module 2 revision"). They are
+kept as supplied — only you can confirm whether that is intentional.
+
+---
+
+## Links used (all supplied, used verbatim)
 
-### Module 4: Normal Forms and Properties of Context-Free Languages    (10 hours | CO1)
+**Question bank — previous 4 years, 3 hours, CO1–CO5**
+`https://doi.org/10.5281/zenodo.24335532`
 
-| Lecture | Topic | Video |
-| --- | --- | --- |
-| M4-L1| Normal forms for context-free grammars | [Watch on YouTube](https://youtu.be/QtnUJRYIGQQ) |
-| M4-L2 | Eliminating epsilon-productions and unit productions | [Watch on YouTube](https://youtu.be/0MXAjqHtJls) |
-| M4-L3 | Grammar simplification problems| [Watch on YouTube](https://youtu.be/F39XvkVAfUM). |
-| M4-L4 | Chomsky normal form  | [Watch on YouTube](https://youtu.be/fkoeKWKceAM). |
-| M4-L5 | Chomsky normal form conversion problems| [Watch on YouTube](https://youtu.be/5KWZRTNh_N0) |
-| M4-L6 | The pumping lemma for context-free languages | [Watch on YouTube](https://youtu.be/PDAY32RaYi8). |
-| M4-L7 | Applying the CFL pumping lemma | [Watch on YouTube](https://youtu.be/jqvIXoX84GY). |
-| M4-L8 | Closure properties of context-free languages| [Watch on YouTube](https://youtu.be/NWYBUwiqkhQ) |
-| M4-L9 | Using closure properties to analyze languages | [Watch on YouTube](https://youtu.be/j6iUoQc3XYs) |
-| M4-L10 |Module 4 revision; short quiz | [Watch on YouTube](https://youtu.be/5v0xqrnxkaI). |
+**Module notes (Zenodo DOI)**
 
-### Module 5: Turing Machines and Undecidability    (10 hours | CO1)
+| Module | DOI |
+| --- | --- |
+| M1 Introduction to Finite Automata | `zenodo.24335981` |
+| M2 Regular Expressions and Properties | `zenodo.24336102` |
+| M3 CFG and Pushdown Automata | `zenodo.24336261` |
+| M4 Normal Forms and Properties of CFLs | `zenodo.24411758` |
+| M5 Turing Machines and Undecidability | `zenodo.24734678` |
 
-| Lecture | Topic | Video |
-| --- | --- | --- |
-| M5-L1| Introduction to Turing machines | [Watch on YouTube](https://youtu.be/mbOBZ-N44eM) |
-| M5-L2 | The Turing machine | [Watch on YouTube](https://youtu.be/QPIGYeEvSuE) |
-| M5-L3 | The language of a Turing machine| [Watch on YouTube](https://youtu.be/UeeNVFi0Oj8). |
-| M5-L4 | Turing machine design problems  | [Watch on YouTube](https://youtu.be/G5ZdlsDepng). |
-| M5-L5 | Programming techniques for Turing machines| [Watch on YouTube](https://youtu.be/BCfRha_nYkA) |
-| M5-L6 | Turing machine construction problems | [Watch on YouTube](https://youtu.be/igXNIaMDryA). |
-| M5-L7 | Extensions to the basic Turing machine | [Watch on YouTube](https://youtu.be/l6C8RcGX8xA). |
-| M5-L8 | Undecidability | [Watch on YouTube](https://youtu.be/N19ZMkJ4fSE) |
-| M5-L9 | Problems on recursive and recursively enumerable languages and undecidability | [Watch on YouTube](https://youtu.be/yPQ0t2WO1bk) |
-| M5-L10 | Module 5 revision and course-wide CO quiz | [Watch on YouTube](https://youtu.be/0ioyMT5hgjw). |
+**Classroom slides (Google Drive file ids)**
 
-> More modules and lectures will be added as they are published. ⭐ Star this repo to stay updated!
-                                                       🎓 Theory of Computation (BCS503) – Video Lectures
+`10oSZxrA0vds3qoR__RJ9QC67E-XSw629` · `1Z9o-REgWQZvo6wcgnWccDTkmaPiyL3Ll` ·
+`1-1JbaTeCjbaSuiiqLuWUI76bRRrSGPVW` · `1k5p7YqWj24IWRWbBxM24Fpr06YLBf_8C` ·
+`1LHi4gJPiGKaHmVZBuXJ-mIfteWMe5AoP`
 
-VTU Scheme 2022 | Semester V | 4 Credits | Professional Core Course
+**Community** — YouTube `@Dr.LokeshMR`, LinkedIn `lokesh-m-r-b6880b169`,
+Instagram `lokeshmrmysore`, Telegram `-1003930242341`,
+WhatsApp `0029VbE13OS7dmeY7Rsgf12o`, GitHub `lokeshmr23`, JFLAP `jflap.org`.
 
-Free video lectures, tutorials and JFLAP demonstrations for Theory of Computation (BCS503), organised module by module and session by session.
+No other external hosts are referenced. The page loads nothing from the network
+except Google Fonts.
 
-⭐ Star this repo and 🔔 subscribe on YouTube to get new lectures as they are published.
+---
 
-📚 Course at a Glance
+## Editing content
 
-Item	Details
+All course data lives in one `MODULES` config at the top of the `<script>` block,
+plus an `OUTCOMES` array and a `COURSE` object:
 
-Course Title	Theory of Computation
+```js
+const MODULES = [
+ { id:1, title:"Introduction to Finite Automata", hours:10, co:"CO1",
+   notes:"https://doi.org/10.5281/zenodo.24335981",
+   slides:"https://drive.google.com/file/d/.../view?usp=drive_link",
+   qbank:"https://doi.org/10.5281/zenodo.24335532",
+   lectures:[
+  {code:"M1-L1", topic:"Introduction to Finite Automata", url:"https://youtu.be/YNv9m_pyhqA"},
+  ...
+ ]},
+];
+```
 
-Course Code	BCS503
+* Fix or add a lecture → edit that module's `lectures` array.
+* Change notes / slides / question bank → edit `notes`, `slides`, `qbank`.
+  An empty string removes that button for that module.
+* Add a CO → append to `OUTCOMES`; the table renders itself.
 
-Semester	V
+### Data-driven vs. written text
 
-Credits	04
+| From the configs | Written in the HTML |
+| --- | --- |
+| 52 lecture cards and links | Hero headline and sub-line |
+| Module titles, hours, CO chips | "Why students use it" cards |
+| Notes / slides / bank buttons | Exam routine and tips |
+| CO table, JFLAP card | FAQ answers, teacher paragraph |
 
-Teaching Hours/Week (L:T:P:S)	3:2:0:0
+---
 
-Total Pedagogy Hours	50 (30 lecture + 20 tutorial)
+## Behaviour
 
-CIE Marks	50 (25 tests + 25 assignment)
+- **Watched state is in memory only** — ticks reset on reload. `localStorage` is
+  used only for the light/dark theme.
+- **Videos load on click** — a poster facade first, the iframe only on play.
+- **Accessible** — skip link, landmarks, `aria-expanded`, progress bars with
+  `aria-valuenow`, visible focus rings, keyboard operable.
+- **Responsive** — no horizontal overflow at 320, 390, 768 or 1440 px.
 
-SEE Marks	50 (3 hours)
+---
 
-Total Marks	100
+## Deploy (GitHub → Render)
 
-Textbook: Hopcroft, Motwani and Ullman, Introduction to Automata Theory, Languages, and Computation, 2nd Edition.
+This folder is the site root: `index.html` at the top, nothing nested.
 
-🎯 Course Outcomes (COs)
+**1. Push to GitHub**
 
-By the end of the course, you will be able to:
+```bash
+git init
+git add .
+git commit -m "BCS503 Theory of Computation — lecture series site"
+git branch -M main
+git remote add origin https://github.com/lokeshmr23/bcs503-lectures.git
+git push -u origin main
+```
 
-CO	Outcome	Bloom Level
+Create the repo empty first at <https://github.com/new> — no README, no
+.gitignore, or the first push is rejected.
 
-CO1	Apply the fundamentals of automata theory to write DFA, NFA, Epsilon-NFA and convert between them.	L3 – Apply
+**2. Render — static site**
 
-CO2	Prove the properties of regular languages using regular expressions.	L3/L4 – Apply/Analyze
+| Field | Value |
+| --- | --- |
+| Root Directory | *(empty)* |
+| Build Command | *(empty)* |
+| **Publish Directory** | **`.`** |
 
-CO3	Design context-free grammars (CFGs) and pushdown automata (PDAs) for formal languages.	L3/L6 – Apply/Create
+Or use **New → Blueprint** and let `render.yaml` configure it (cache headers,
+auto-deploy on push).
 
-CO4	Design Turing machines to solve computational problems.	L3/L6 – Apply/Create
+You get `https://bcs503-lectures.onrender.com`.
 
-CO5	Explain the concepts of decidability and undecidability.	L2 – Understand
+**3. After the first deploy**, replace the guessed canonical URL in `index.html`
+(`lecturer-video-on-theory-of-computation.onrender.com`) with your real one —
+two lines in `<head>` — then `git push`. Render redeploys automatically.
 
-🗂️ Modules Overview
-Module	Title	Key Topics	COs	Hours
+Every later edit is the same loop: **edit `index.html` → commit → push**. There
+is no build step.
 
-1	Introduction to Finite Automata	DFA, NFA, text search application, Epsilon-NFA	CO1	10
+## Placeholders to fill
 
-2	Regular Expressions and Properties of Regular Languages	Regular expressions, pumping lemma, closure properties, DFA minimization	CO1, CO2	10
+| Placeholder | Where |
+| --- | --- |
+| `[Add institution]` | Teacher section |
+| `[Add institution]` | Footer blurb |
+| Canonical + `og:url` | `<head>` — replace the guessed Render URL |
 
-3	Context-Free Grammars and Pushdown Automata	CFGs, parse trees, ambiguity, PDAs, DPDAs	CO3	10
+Nothing on the page invents pass rates, rankings, fees, video durations,
+publication counts or VTU rules. Every number is either supplied in the brief or
+derived from the supplied lecture lists.
 
-4	Normal Forms and Properties of Context-Free Languages	Grammar simplification, Chomsky normal form, CFL pumping lemma, closure properties	CO3	10
+---
 
-5	Turing Machines and Undecidability	Turing machines, programming techniques, extensions, recursive and RE languages	CO4, CO5	10
-🎥 Video Lecture Index
+## Rebuilding from source
 
-Each module has 10 one-hour sessions (6 lectures + 4 tutorials). Lecture links are added as videos are published.
+```bash
+python3 build_bcs503.py     # -> bcs503-site/index.html
+```
 
-Module 2: Regular Expressions and Properties of Regular Languages (10 hours | CO1, CO2)
+- `bcs503_data.py` — modules, lectures, notes, slides, banks, COs
+- `build_bcs503.py` — reads the BCS701 site as a template and rewrites it
+- `verify_bcs503.py` — Playwright suite, 32 checks
 
-🔜 Coming soon
-
-Module 3: Context-Free Grammars and Pushdown Automata (10 hours | CO3)
-
-🔜 Coming soon
-
-Module 4: Normal Forms and Properties of Context-Free Languages (10 hours | CO3)
-
-🔜 Coming soon
-
-Module 5: Turing Machines and Undecidability (10 hours | CO4, CO5)
-
-🔜 Coming soon
-
-🛠️ Tools Used
-JFLAP: free, open-source tool for building and simulating DFAs, NFAs, Epsilon-NFAs, regular expressions, CFGs, PDAs and Turing machines.
-
-📝 Assessment Pattern (Quick Reference)
-
-CIE (50 marks): 25 marks for two Internal Assessment tests, plus 25 marks for the assignment component (JFLAP tool activity: 10 marks, RBTL-4 assignments: 15 marks).
-
-SEE (50 marks): 3 hours, ten questions of 20 marks (2 per module). Answer 5 full questions, choosing one from each module. Scaled to 50.
-
-🚀 How to Use This Repository
-
-Pick a module from the index above and watch the lectures in session order.
-
-Practise the tutorial problems and try the same constructions in JFLAP.
-
-Check the mapped CO and Bloom level of each topic to focus your exam preparation.
-
-Revisit the module revision and quiz session before each IA test and the SEE.
-
-🤝 Contributing
-
-Found an error or want to suggest a topic or problem? Open an Issue or submit a Pull Request.
-
-🔗 Connect
-▶️ YouTube: [https://www.youtube.com/@Dr.LokeshMR]
-
-💼 LinkedIn: [https://www.linkedin.com/in/lokesh-m-r-b6880b169/]
-
-📸 Instagram: [https://www.instagram.com/lokeshmrmysore/]
-
-📢 Telegram: [https://web.telegram.org/a/#-1003930242341]
-
-💬 WhatsApp Channel: [https://whatsapp.com/channel/0029VbE13OS7dmeY7Rsgf12o]
-
-⚠️ Disclaimer
-
-These materials are for educational use and follow the VTU Scheme 2022 BCS503 syllabus. Always refer to the official VTU syllabus and your instructor's guidance for the latest updates.
-
-⭐ If this helped you, please star the repository and share it with your classmates!
+Editing `index.html` directly is fine too; the `MODULES` config inside it is the
+same data.
