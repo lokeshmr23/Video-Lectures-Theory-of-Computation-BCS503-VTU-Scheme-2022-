@@ -10,12 +10,12 @@
      ============================================================ -->
 <meta name="description" content="Free module-wise video lecture series for VTU BCS503 Theory of Computation — Semester V, Scheme 2022. 5 modules, 52 lectures, module notes, classroom slides, a 4-year solved question bank and JFLAP demonstrations, CO1–CO5 mapped." />
 <meta name="author" content="Dr. Lokesh M R" />
-<link rel="canonical" href="https://lecturer-video-on-theory-of-computation.onrender.com/" /><!-- EDIT: your live URL -->
+<link rel="canonical" href="https://video-lectures-theory-of-computation.onrender.com/" /><!-- EDIT: your live URL -->
 <meta property="og:type" content="website" />
 <meta property="og:title" content="BCS503 Theory of Computation — Free VTU Video Lectures" />
 <meta property="og:description" content="50 free lectures + notes, slides and a 4-year solved question bank, module-wise, mapped to CO1–CO5. JFLAP demonstrations included. Built for VTU Semester V (Scheme 2022)." />
 <meta property="og:image" content="./dr_lokesh_professor_new.png" />
-<meta property="og:url" content="https://lecturer-video-on-theory-of-computation.onrender.com/" /><!-- EDIT: your live URL -->
+<meta property="og:url" content="https://video-lectures-theory-of-computation.onrender.com/" /><!-- EDIT: your live URL -->
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="BCS503 Theory of Computation — Free VTU Video Lectures" />
 <meta name="twitter:description" content="Module-wise lecture series for VTU Semester V (Scheme 2022). 5 modules · 52 lectures · notes + slides + 4-year question bank · free." />
@@ -37,7 +37,7 @@
   "@type": "Course",
   "name": "Theory of Computation (BCS503) — VTU Scheme 2022",
   "description": "Free module-wise video lecture series for VTU BCS503 Theory of Computation, Semester V, Scheme 2022. Five modules, fifty-two sessions with JFLAP demonstrations, module notes, classroom presentations and a solved 4-year question bank, mapped to CO1–CO5.",
-  "url": "https://lecturer-video-on-theory-of-computation.onrender.com/",
+  "url": "https://video-lectures-theory-of-computation.onrender.com/",
   "provider": {
     "@type": "Person",
     "name": "Dr. Lokesh M R",
@@ -819,6 +819,41 @@ html[data-theme="dark"] .res-pill{background:#0c1e2b}
 .tool-card p{margin:.2rem 0 0}
 @media(max-width:640px){.tool-card .btn{width:100%;justify-content:center}}
 @media(max-width:640px){.qbank-all .btn{width:100%;justify-content:center}}
+
+/* ============================================================
+   BCS503 — January 2027 SEE block
+   ============================================================ */
+.j27-grid{display:grid;gap:13px}
+@media(min-width:900px){.j27-grid{grid-template-columns:1.02fr 1fr;align-items:start}}
+.j27-grid h3{margin:.55rem 0 .35rem;font-family:var(--serif);font-size:1.18rem;color:var(--ink)}
+.j27-breakdown{display:grid;gap:5px;margin:.7rem 0 1rem;font-size:.83rem}
+.j27-breakdown > div{display:flex;justify-content:space-between;gap:12px;padding-bottom:5px;border-bottom:1px dashed var(--line)}
+.j27-breakdown > div:last-child{border-bottom:0;padding-bottom:0}
+.j27-breakdown dt{color:var(--muted);margin:0}
+.j27-breakdown dd{margin:0;font-weight:700;color:var(--ink);white-space:nowrap}
+.j27-video .player-lg{max-width:none;margin:10px 0 0}
+.j27-vcap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:10px 0 0;font-size:.8rem;color:var(--muted)}
+.j27-vcap a{font-weight:700;color:var(--teal-strong);text-decoration:none}
+.j27-vcap a:hover{text-decoration:underline}
+.j27-slots{display:grid;gap:10px;margin-top:14px}
+@media(min-width:700px){.j27-slots{grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}}
+.j27-slot{display:flex;flex-direction:column;gap:.2rem;padding:.8rem .9rem;border-radius:var(--radius);
+  background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow-sm);text-decoration:none;min-width:0}
+.j27-slot b{font-size:.95rem;color:var(--ink)}
+.j27-slot span{font-size:.79rem;color:var(--muted);line-height:1.35}
+.j27-slot em{margin-top:.35rem;font-style:normal;font-size:.74rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:var(--teal-strong)}
+.j27-slot.is-live{transition:transform .15s ease,box-shadow .15s ease}
+.j27-slot.is-live:hover{transform:translateY(-2px);box-shadow:var(--shadow-md)}
+.j27-slot.is-soon{background:color-mix(in srgb,var(--muted) 6%,var(--surface))}
+.j27-slot.is-soon em{color:var(--muted)}
+
+/* twelve nav items must stay on one line from the phone breakpoint up to a
+   wide desktop — tighten the link metrics instead of letting labels wrap */
+.nav-list a{white-space:nowrap}
+@media(min-width:1010px) and (max-width:1500px){
+  .nav-list a{padding:.45rem .42rem;font-size:.79rem}
+  .nav-list{gap:0}
+}
 </style>
 </head>
 <body>
@@ -840,13 +875,14 @@ html[data-theme="dark"] .res-pill{background:#0c1e2b}
       </a>
       <ul class="nav-list" id="navList">
         <li><a href="#series">Lectures</a></li>
-        <li><a href="#papers">Question Bank</a></li>
+        <li><a href="#jan2027">Jan 2027</a></li>
+        <li><a href="#papers">Q-Bank</a></li>
         <li><a href="#outcomes">COs</a></li>
         <li><a href="#notes">Notes</a></li>
         <li><a href="#slides">Slides</a></li>
         <li><a href="#plan">Plan</a></li>
         <li><a href="#routine">Exam</a></li>
-        <li><a href="#instructor">Your Teacher</a></li>
+        <li><a href="#instructor">Teacher</a></li>
         <li><a href="#resources">Resources</a></li>
         <li><a href="#faq">FAQ</a></li>
       </ul>
@@ -868,13 +904,14 @@ html[data-theme="dark"] .res-pill{background:#0c1e2b}
     <div class="wrap">
       <ul>
         <li><a href="#series">Video Lectures (Module 1–5)</a></li>
+        <li><a href="#jan2027">January 2027 — most expected questions &amp; videos</a></li>
         <li><a href="#papers">Solved Question Bank (previous 4 years)</a></li>
         <li><a href="#outcomes">Course Outcomes &amp; JFLAP</a></li>
         <li><a href="#notes">Module-wise Notes (DOI)</a></li>
         <li><a href="#slides">Classroom Presentations (Drive)</a></li>
         <li><a href="#plan">Study Time Planner</a></li>
         <li><a href="#routine">Exam Preparation Guide</a></li>
-        <li><a href="#instructor">Your Teacher</a></li>
+        <li><a href="#instructor">Teacher</a></li>
         <li><a href="#resources">Resources &amp; Community</a></li>
         <li><a href="#faq">FAQ</a></li>
       </ul>
@@ -949,6 +986,7 @@ html[data-theme="dark"] .res-pill{background:#0c1e2b}
           <a href="#series" data-open-module="3"><b>M3</b> CFG &amp; PDA</a>
           <a href="#series" data-open-module="4"><b>M4</b> Normal forms</a>
           <a href="#series" data-open-module="5"><b>M5</b> Turing machines</a>
+          <a href="#jan2027"><b>NEW</b> Jan 2027 Q&amp;A</a>
           <a href="#papers"><b>QB</b> 4-year papers</a>
         </nav>
       </div>
@@ -1047,6 +1085,62 @@ html[data-theme="dark"] .res-pill{background:#0c1e2b}
     <div class="note-inline">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v5h1"/></svg>
       <span>Each module also carries its <strong>notes</strong> (Zenodo DOI) and <strong>classroom slides</strong> (Google Drive). Solved previous-year papers live in the <a href="#papers">question bank</a>. Watched progress is kept in this browser tab only and resets when you reload.</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     JANUARY 2027 SEE — most expected questions PDF (Google Drive) and the
+     module-wise exam-preparation videos. Data: JAN2027 in bcs503_data.py
+     ============================================================ -->
+<section id="jan2027" aria-labelledby="jan2027-title">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">New &middot; January 2027 SEE</span>
+      <h2 id="jan2027-title">Most expected questions, with answers</h2>
+      <p>A module-wise question set written for the January 2027 SEE &mdash; 36 questions with full answers across all five modules &mdash; plus an exam-preparation video walkthrough for each module. Independent practice material built from recent VTU papers: not an official paper, and not a guarantee of predicted questions.</p>
+    </div>
+
+    <div class="j27-grid">
+      <div class="panel j27-qset">
+        <span class="chip co">Q1&ndash;Q36 &middot; CO1&ndash;CO5</span>
+        <h3>Most Expected Questions with Answers</h3>
+        <p class="small">One PDF, split by module, with a written answer under every question. Each entry states a suggested pattern &mdash; marks, Bloom level and CO &mdash; and the paper reference it was adapted from, so you can see what is practice and what actually appeared.</p>
+        <dl class="j27-breakdown"><div><dt>Module 1</dt><dd>Q1–Q9</dd></div><div><dt>Module 2</dt><dd>Q10–Q16</dd></div><div><dt>Module 3</dt><dd>Q17–Q23</dd></div><div><dt>Module 4</dt><dd>Q24–Q29</dd></div><div><dt>Module 5</dt><dd>Q30–Q36</dd></div></dl>
+        <a class="btn btn-primary" href="https://drive.google.com/file/d/1quQ2sE_hhDSkog53sslwk_uGkUM1ystx/view?usp=drive_link" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5a2 2 0 0 1 2-2h9l5 5v11a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2Z"/><path d="M12 11v6"/><path d="m9 14 3 3 3-3"/></svg>
+          Open the question set (PDF)
+        </a>
+      </div>
+
+      <div class="panel j27-video">
+        <span class="chip co">Video walkthrough</span>
+        <h3>Module 1 &middot; Finite Automata: DFA, NFA & ε-NFA</h3>
+        <div class="player-lg">
+          <div class="player-frame" id="janPlayerM1" data-video-id="TFK6A6YeCZg">
+            <button class="player-facade" type="button" aria-label="Play the Module 1 exam preparation video">
+              <span>
+                <span class="play-big" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="#fff"><path d="M9 6.5v11l9-5.5z"/></svg>
+                </span>
+                <span class="pf-title">Module 1 &middot; Finite Automata: DFA, NFA & ε-NFA</span>
+                <span class="pf-sub">Click to play &middot; loads only when you need it</span>
+              </span>
+            </button>
+          </div>
+        </div>
+        <p class="j27-vcap">
+          <span>January 2027 exam preparation &middot; Module 1</span>
+          <a href="https://youtu.be/TFK6A6YeCZg" target="_blank" rel="noopener noreferrer">Watch on YouTube &rarr;</a>
+        </p>
+      </div>
+    </div>
+
+    <div class="j27-slots"><a class="j27-slot is-live" href="https://youtu.be/TFK6A6YeCZg" target="_blank" rel="noopener noreferrer"><b>M1</b><span>Finite Automata: DFA, NFA & ε-NFA</span><em>Watch on YouTube &rarr;</em></a><a class="j27-slot is-live" href="https://youtu.be/keCyInACh2U" target="_blank" rel="noopener noreferrer"><b>M2</b><span>Regular Expressions & Languages</span><em>Watch on YouTube &rarr;</em></a><a class="j27-slot is-live" href="https://youtu.be/D613oY5fR1c" target="_blank" rel="noopener noreferrer"><b>M3</b><span>Context-Free Grammars & PDA</span><em>Watch on YouTube &rarr;</em></a><div class="j27-slot is-soon"><b>M4</b><span>Normal Forms and Properties of Context-Free Languages</span><em>Coming soon</em></div><div class="j27-slot is-soon"><b>M5</b><span>Turing Machines and Undecidability</span><em>Coming soon</em></div></div>
+
+    <div class="note-inline">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v5h1"/></svg>
+      <span>Attempt each question with the book closed before reading its answer &mdash; Module 1 works best after the <a href="#series">M1 lectures</a>. The previous four years of solved papers stay in the <a href="#papers">question bank</a>.</span>
     </div>
   </div>
 </section>
@@ -1388,6 +1482,10 @@ html[data-theme="dark"] .res-pill{background:#0c1e2b}
       </details>
       <details class="faq-item">
         <summary>What is in the question bank?</summary>
+        <div class="faq-body">The <a href="#jan2027">January 2027 block</a> carries one module-wise PDF of the most expected questions with written answers (Q1&ndash;Q36) plus an exam-preparation video walkthrough per module &mdash; Modules 1, 2 and 3 are live and Modules 4 and 5 follow as they are recorded. It is independent practice material, not an official VTU paper.</div>
+      </details>
+      <details>
+        <summary>What does the solved question bank cover?</summary>
         <div class="faq-body">Solved previous-year papers covering the <strong>last four years</strong>, one bank per module, plus a <a href="#papers">full course bank</a> mapped across CO1–CO5 for the 3-hour SEE. Attempt the paper first, then check the worked solution.</div>
       </details>
       <details class="faq-item">
@@ -1443,6 +1541,7 @@ html[data-theme="dark"] .res-pill{background:#0c1e2b}
         <h3>Start here</h3>
         <ul>
           <li><a href="#series">All 52 lectures</a></li>
+          <li><a href="#jan2027">January 2027 expected questions</a></li>
           <li><a href="#papers">Solved question bank</a></li>
           <li><a href="#notes">Module notes (DOI)</a></li>
           <li><a href="#slides">Classroom slides</a></li>
@@ -2176,5 +2275,6 @@ const PLANNER = {
 
 })();
 </script>
-</body>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"1954b47c125f43f8b4338b3c4f804e4f","spa":2}' crossorigin="anonymous"></script>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6cc26537feda7c6',t:'MTc5Nzc0MzUyMQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6cc26537feda7c6',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
 </html>
