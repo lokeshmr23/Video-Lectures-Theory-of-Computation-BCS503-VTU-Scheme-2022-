@@ -16,7 +16,7 @@ beyond Google Fonts.
 
 | File | What it is |
 | --- | --- |
-| `index.html` | The entire site — HTML, CSS and JS in one file (~126 KB) |
+| `index.html` | The entire site — HTML, CSS and JS in one file (~134 KB) |
 | `dr_lokesh_professor_new.png` | Profile photo used in the teacher section |
 | `render.yaml` | Render Blueprint for a static deploy |
 | `robots.txt` | Allows all crawlers |
@@ -48,13 +48,16 @@ beyond Google Fonts.
 2. **Why this series** — three value cards.
 3. **Lecture series** — course facts (BCS503, Sem V, 04 credits), featured
    player, topic search, progress bar, five accordions.
-4. **Question bank** — five module banks + the full 4-year course bank.
-5. **Module-wise notes** — five rows, one Zenodo DOI each.
-6. **Classroom presentations** — five rows, one Drive deck each.
-7. **Course outcomes** — CO1–CO5 with Bloom levels, plus the JFLAP card.
-8. **Study time planner** — days left × hours per day → a day-by-day plan.
-9. **Exam guide** — 4-step routine, tips, final-week revision table.
-10. **Your teacher**, **Resources**, **FAQ**, **final CTA**.
+4. **January 2027 SEE** — the most-expected-questions PDF (Q1–Q36) with the
+   module-wise exam-preparation videos; Module 1 is live, Module 2–5 show
+   "coming soon" until each walkthrough is published.
+5. **Question bank** — five module banks + the full 4-year course bank.
+6. **Module-wise notes** — five rows, one Zenodo DOI each.
+7. **Classroom presentations** — five rows, one Drive deck each.
+8. **Course outcomes** — CO1–CO5 with Bloom levels, plus the JFLAP card.
+9. **Study time planner** — days left × hours per day → a day-by-day plan.
+10. **Exam guide** — 4-step routine, tips, final-week revision table.
+11. **Your teacher**, **Resources**, **FAQ**, **final CTA**.
 
 ---
 
@@ -101,6 +104,20 @@ kept as supplied — only you can confirm whether that is intentional.
 
 ## Links used (all supplied, used verbatim)
 
+**January 2027 SEE — most expected questions with answers (Google Drive PDF)**
+
+`https://drive.google.com/file/d/1quQ2sE_hhDSkog53sslwk_uGkUM1ystx/view?usp=drive_link`
+
+Question ranges as numbered in that PDF: Module 1 Q1–Q9 · Module 2 Q10–Q16 ·
+Module 3 Q17–Q23 · Module 4 Q24–Q29 · Module 5 Q30–Q36 (36 in total).
+
+**January 2027 SEE — exam-preparation videos**
+
+| Module | Video | ID |
+| --- | --- | --- |
+| M1 Finite Automata: DFA, NFA & ε-NFA | `https://youtu.be/TFK6A6YeCZg` | `TFK6A6YeCZg` |
+| M2–M5 | *not published yet — the page shows "Coming soon"* | — |
+
 **Question bank — previous 4 years, 3 hours, CO1–CO5**
 `https://doi.org/10.5281/zenodo.24335532`
 
@@ -126,6 +143,25 @@ WhatsApp `0029VbE13OS7dmeY7Rsgf12o`, GitHub `lokeshmr23`, JFLAP `jflap.org`.
 
 No other external hosts are referenced. The page loads nothing from the network
 except Google Fonts.
+
+---
+
+## Updating the January 2027 block
+
+Everything for that section comes from `JAN2027` in `bcs503_data.py`:
+
+```python
+JAN2027 = {
+    "pdf": "https://drive.google.com/file/d/<id>/view?usp=drive_link",
+    "ranges": [("Module 1", "Q1–Q9"), ...],          # shown as the Q-ranges list
+    "videos": {"M1": ("Finite Automata: DFA, NFA & ε-NFA", "TFK6A6YeCZg")},
+}
+```
+
+Publishing the Module 2 walkthrough is a one-line change — add
+`"M2": ("Regular Expressions and Properties", "<youtube-id>")` to `videos`,
+rebuild, and that slot turns from "Coming soon" into a live link. The page
+handles 1–5 videos without any layout change.
 
 ---
 
@@ -185,7 +221,7 @@ git init
 git add .
 git commit -m "BCS503 Theory of Computation — lecture series site"
 git branch -M main
-git remote add origin https://github.com/lokeshmr23/bcs503-lectures.git
+git remote add origin https://github.com/lokeshmr23/Video-Lectures-Theory-of-Computation-BCS503-VTU-Scheme-2022-.git
 git push -u origin main
 ```
 
@@ -203,10 +239,10 @@ Create the repo empty first at <https://github.com/new> — no README, no
 Or use **New → Blueprint** and let `render.yaml` configure it (cache headers,
 auto-deploy on push).
 
-You get `https://bcs503-lectures.onrender.com`.
+You get a `*.onrender.com` URL — whatever name Render assigns to the service.
 
 **3. After the first deploy**, replace the guessed canonical URL in `index.html`
-(`lecturer-video-on-theory-of-computation.onrender.com`) with your real one —
+(`https://video-lectures-theory-of-computation.onrender.com`) with your real one —
 two lines in `<head>` — then `git push`. Render redeploys automatically.
 
 Every later edit is the same loop: **edit `index.html` → commit → push**. There
@@ -234,7 +270,7 @@ python3 build_bcs503.py     # -> bcs503-site/index.html
 
 - `bcs503_data.py` — modules, lectures, notes, slides, banks, COs
 - `build_bcs503.py` — reads the BCS701 site as a template and rewrites it
-- `verify_bcs503.py` — Playwright suite, 32 checks
+- `verify_bcs503.py` — Playwright suite, 40 checks (includes the January 2027 block)
 
 Editing `index.html` directly is fine too; the `MODULES` config inside it is the
 same data.
