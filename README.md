@@ -48,9 +48,9 @@ beyond Google Fonts.
 2. **Why this series** — three value cards.
 3. **Lecture series** — course facts (BCS503, Sem V, 04 credits), featured
    player, topic search, progress bar, five accordions.
-4. **January 2027 SEE** — the most-expected-questions PDF (Q1–Q36) with the
-   module-wise exam-preparation videos; Module 1 is live, Module 2–5 show
-   "coming soon" until each walkthrough is published.
+4. **January 2027 SEE** — the most-expected-questions PDF (Q1–Q36) plus the
+   exam-preparation video walkthrough for **all five modules** (M1–M5), one card
+   per module.
 5. **Question bank** — five module banks + the full 4-year course bank.
 6. **Module-wise notes** — five rows, one Zenodo DOI each.
 7. **Classroom presentations** — five rows, one Drive deck each.
@@ -116,7 +116,12 @@ Module 3 Q17–Q23 · Module 4 Q24–Q29 · Module 5 Q30–Q36 (36 in total).
 | Module | Video | ID |
 | --- | --- | --- |
 | M1 Finite Automata: DFA, NFA & ε-NFA | `https://youtu.be/TFK6A6YeCZg` | `TFK6A6YeCZg` |
-| M2–M5 | *not published yet — the page shows "Coming soon"* | — |
+| M2 Regular Expressions & Languages | `https://youtu.be/keCyInACh2U` | `keCyInACh2U` |
+| M3 Context-Free Grammars & PDA | `https://youtu.be/D613oY5fR1c` | `D613oY5fR1c` |
+| M4 CNF, GNF & CFL Pumping Lemma | `https://youtu.be/NSHllc2ET5c` | `NSHllc2ET5c` |
+| M5 Turing Machines & Undecidability | `https://youtu.be/VRZI2I58-oQ` | `VRZI2I58-oQ` |
+
+All five walkthroughs are published — the section is complete.
 
 **Question bank — previous 4 years, 3 hours, CO1–CO5**
 `https://doi.org/10.5281/zenodo.24335532`
@@ -158,10 +163,12 @@ JAN2027 = {
 }
 ```
 
-Publishing the Module 2 walkthrough is a one-line change — add
-`"M2": ("Regular Expressions and Properties", "<youtube-id>")` to `videos`,
-rebuild, and that slot turns from "Coming soon" into a live link. The page
-handles 1–5 videos without any layout change.
+The block is complete, but the mechanism stays useful: add or replace an entry
+in `videos` and rebuild. A new `"M2": ("<title>", "<youtube-id>")` turns that
+module's tile from "Coming soon" into a live YouTube link, and the FAQ sentence
+("all five module walkthroughs are live") rewrites itself from the same dict —
+the page handles 1–5 videos with no layout or copy changes. Removing an entry
+puts the tile back to "Coming soon".
 
 ---
 
